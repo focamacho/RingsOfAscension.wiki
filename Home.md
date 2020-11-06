@@ -10,19 +10,19 @@ _Ring of Regeneration_
  - Strongholds
 
 _Ring of Slow Falling_
- - Simple Dungeon; Underwater Ruins
+ - Simple Dungeon; Buried Treasure; End City
 
 _Ring of Strength_
- - Strongholds
+ - Strongholds; Pillager Outpost; Bastion
 
 _Ring of Water Breathing_
- - Underwater Ruins; Buried Treasure
+ - Spawn Bonus Chest; Underwater Ruins; Buried Treasure
 
 _Ring of Speed_
- - Simple Dungeon; Buried Treasure
+ - Spawn Bonus Chest; Simple Dungeon; Buried Treasure
 
 _Ring of Night Vision_
- - Spawn Bonus Chest; Simple Dungeon; Buried Treasure; Ruined Portal
+ - Spawn Bonus Chest; Simple Dungeon; Abandoned Mineshaft
 
 _Ring of Jump Boost_
  - End City; Igloo; Desert Pyramid
@@ -46,13 +46,13 @@ _Ring of Poison Resistance_
  - Jungle Temple; End City; Shipwreck; Bastion
 
 _Ring of Hungerless_
- - Village Butcher Chest; End City
+ - Village Butcher Chest; End City; Woodland Mansion
 
 _Ring of Growth_
  - Jungle Temple
 
 _Ring of Knockback Resistance_
- - End City; Shipwreck; Bastion
+ - End City; Nether Bridge; Bastion
 
 _Ring of Health_
  - End City; Stronghold; Bastion
